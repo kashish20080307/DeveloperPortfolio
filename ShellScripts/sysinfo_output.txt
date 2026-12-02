@@ -1,0 +1,10 @@
+Name: Kashish Sheoran | Roll No: 2601730316 | Date: Wed Dec  2 04:45:37 UTC 2026
+CPU(s):                                  10
+Model name:                              Intel(R) Core(TM) Ultra 5 115U
+NUMA node0 CPU(s):                       0-9
+Total: 7.5Gi | Used: 508Mi
+    PID COMMAND         %CPU
+      1 systemd          0.0
+     84 systemd-udevd    0.0
+    148 networkd-dispat  0.0
+Report generated successfully.
